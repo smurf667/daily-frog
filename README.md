@@ -23,7 +23,10 @@ This was inspired by the unsurpassed [Daily Toast](https://dailytoast.io/).
 
 The initial application and SVG were created using [Claude](https://claude.ai).
 
-Sounds:
-- The bubble sound is based on https://freesound.org/people/busabx/sounds/736969/
-- The cry sounds is based on https://freesound.org/people/d.n.audio.uk/sounds/414898/
-- The blink sounds is based on https://freesound.org/people/Tagiri/sounds/390686/
+**Sounds**
+
+| File | Attribution |
+|------|-------------|
+| `bubbles.mp3` | water and bubbles soundscape 02 by busabx -- https://freesound.org/s/736969/ -- License: Attribution 4.0 |
+| `cry.mp3` | Undead Anguish by d.n.audio.uk -- https://freesound.org/s/414898/ -- License: Attribution 4.0 |
+| `blink.mp3` | Parpadeo.wav by Tagiri -- https://freesound.org/s/390686/ -- License: Attribution 3.0 |
